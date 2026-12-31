@@ -4,7 +4,7 @@ You can access it by clicking <a href="https://wjmlewis.github.io//Wills-Project
 <img alt="image" src="https://github.com/wjmlewis/Wills-Projects/blob/main/WebsiteScreenshot.png?raw=true" /> <br> 
 ## Features:
 ### **Filters**:
-Allows you to filter between software and hardware projects using simple JS!
+Allows you to filter between software and hardware projects using JS!
 ### **Retro Theme**
 Was messing with some CSS, and made the cards look retro, so the whole website took that theme!
 ### **Super cool CSS**
