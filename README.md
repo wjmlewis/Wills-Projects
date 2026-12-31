@@ -10,7 +10,7 @@ Was messing with some CSS, and made the cards look retro, so the whole website t
 ### **Super cool CSS**
 Try hovering over the buttons!
 ## Other Bits:
-**AI Usage Declaration**: I used AI to help me do the filtering in JavaScript, as I've never used JS before (i didn't copy paste!!) And I also used the google AI overview for things like adding my own custom website button icon! But I mainly used w3schools (which is has been helpful)
+**AI Usage Declaration**: I used AI to help me do the filtering in JavaScript, as I've never used JS before. I also used the google AI overview for things like adding my own custom website button icon! But I mainly used w3schools (which is has been helpful)
 
 ## Now go take a look!!
 
