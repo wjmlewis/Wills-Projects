@@ -2,7 +2,6 @@
 This is my site, that shows what projects I've made!
 You can access it by clicking <a href="https://wjmlewis.github.io//Wills-Projects/">here!</a> <br>
 <img alt="image" src="https://github.com/wjmlewis/Wills-Projects/blob/main/WebsiteScreenshot.png?raw=true" /> <br> 
-(image only shows the header)
 ## Features:
 ### **Filters**:
 Allows you to filter between software and hardware projects using simple JS!
