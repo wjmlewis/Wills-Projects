@@ -1,7 +1,7 @@
 # Will's Projects!
 This is my site, that shows what projects I've made!
 You can access it by clicking <a href="https://wjmlewis.github.io//Wills-Projects/">here!</a> <br>
-<img width="784" height="202" alt="image" src="https://github.com/wjmlewis/Wills-Projects/blob/main/WebsiteScreenshot.png?raw=true" /> <br> 
+<img alt="image" src="https://github.com/wjmlewis/Wills-Projects/blob/main/WebsiteScreenshot.png?raw=true" /> <br> 
 (image only shows the header)
 ## Features:
 ### **Filters**:
