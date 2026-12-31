@@ -1,0 +1,252 @@
+.project-card {
+  border: 3px solid black;
+  border-radius: 8px;
+  padding: 16px;
+  background-color: #c0c0c0;
+  box-shadow:
+    4px 4px 0px #808080,
+    -4px -4px 0px #ffffff,
+    inset 4px 4px 0px #ffffff,
+    inset -4px -4px 0px #808080;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+}
+.filter-button {
+    font-weight: 700;
+    outline: 2px solid black;
+    border-radius: 2px;
+    padding: 8px;
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 26px;
+    transition: transform 0.05s steps(2);
+    cursor: pointer;
+}
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    width: 100%;
+    align-items: center;
+    gap: clamp(12px, 4vw, 48px);
+    padding-inline: clamp(12px, 4vw, 48px);
+    box-sizing: border-box;
+    margin-bottom: 16px;
+    transition: transform 0.05s steps(2);
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.title {
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 48px;
+    text-align: center;
+}
+
+.intro {
+    width: fit-content;
+    max-width: 100%;
+    margin: 0 auto 24px;
+}
+
+.introline-1 {
+    margin: 0 0 12px;
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    font-family: "Jersey 15", sans-serif;
+    font-size: 24px;
+}
+
+.introline-2 {
+    margin: 0;
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+    font-family: "Jersey 15", sans-serif;
+    font-size: 24px;
+}
+
+.divider {
+    height: 5px;
+    background-color: lightgray;
+    margin: 0;
+    border-radius: 5px;
+    flex: 1;
+    min-width: 20px;
+    box-shadow:
+    1px 1px 0px #808080,
+    -1px -1px 0px #ffffff,
+    inset 1px 1px 0px #ffffff,
+    inset -1px -1px 0px #808080;
+}
+
+.introline-1::after {
+    content: "";
+    height: 3px;
+    background-color: rgb(238, 238, 238);
+    border-radius: 5px;
+    flex: 1;
+    min-width: 48px;
+    transform: translateY(-0.25em);
+}
+
+.introline-2::before {
+    content: "";
+    height: 3px;
+    background-color: rgb(238, 238, 238);
+    border-radius: 5px;
+    width: 48px;
+    flex-shrink: 0;
+    transform: translateY(-0.25em);
+}
+
+.project-title {
+    font-family: "Pixelify Sans", sans-serif;
+    font-size: 32px;
+    margin: 0 0 8px;
+    line-height: 1.1;
+}
+
+.project-card img,
+.project-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 18px 6px 18px 6px;
+    display: block;
+    box-shadow:
+    2px 2px 0px #808080,
+    -2px -2px 0px #ffffff,
+    inset 2px 2px 0px #ffffff,
+    inset -2px -2px 0px #808080;
+    transition: transform 0.05s steps(2);
+    cursor: pointer;
+}
+
+.project-text {
+    font-family: "Jersey 15", sans-serif;
+    font-weight: 400;
+}
+
+.tps-github {
+    margin-top: 12px;
+    display: inline-flex;
+    gap: 8px;
+    align-items: center;
+    width: auto;
+}
+
+.github-link {
+    margin-top: 12px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: black;
+    font-family: "Jersey 15", sans-serif;
+    font-size: 28px;
+    line-height: 1;
+}
+
+.github-link span:last-child {
+  transform: translateY(5px); /* Nudges the pixel font down to match the icon's optical center */
+}
+
+.footer-note {
+    font-family: "Jersey 15", sans-serif;
+    font-size: 18px;
+    margin-top: 16px;
+}
+
+.youtube-link {
+    margin-top: 12px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: black;
+    font-family: "Jersey 15", sans-serif;
+    font-size: 28px;
+    line-height: 1;
+}
+
+.website-link {
+    margin-top: 12px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: black;
+    font-family: "Jersey 15", sans-serif;
+    font-size: 28px;
+    line-height: 1;
+}
+
+.tps {
+    --tps-size: 48px;
+    width: var(--tps-size);
+    height: var(--tps-size);
+    flex: 0 0 var(--tps-size);
+    background-repeat: no-repeat;
+    background-size: var(--tps-size) calc(var(--tps-size) * 3);
+    background-position: 0 0;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+    display: inline-block;
+}
+
+.tps-custom {
+    background-image: url("https://github.com/wjmlewis/Wills-Projects/blob/main/globe_spritesheet_16x48.png?raw=true")
+}
+
+a:hover .tps-custom,
+a:focus-visible .tps-custom,
+ .tps-custom:hover {
+    background-position: 0 calc(var(--tps-size) * -1);
+ }
+
+a:active .tps-custom,
+ .tps-custom:active {
+    background-position: 0 calc(var(--tps-size) * -2);
+ }
+
+.footer-links {
+    font-family: "Pixelify Sans", sans-serif;
+    color: black;
+    background-color: #c0c0c0;
+    box-shadow:
+    3px 3px 0px #808080,
+    -3px -3px 0px #ffffff,
+    inset 3px 3px 0px #ffffff,
+    inset -3px -3px 0px #808080;
+    padding: 10px;
+    border-radius: 6px;
+    border: 2px solid black;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 4px;
+    display: inline-block;
+    transition: transform 0.05s steps(2);
+    cursor: pointer;
+}
+
+.filter-button:hover,
+.footer-links:hover,
+.project-image:hover,
+.project-card img:hover {
+    transform: translate(1px, 1px);
+    box-shadow:
+    1px 1px 0px #808080,
+    -1px -1px 0px #ffffff,
+    inset 1px 1px 0px #ffffff,
+    inset -1px -1px 0px #808080;
+}
